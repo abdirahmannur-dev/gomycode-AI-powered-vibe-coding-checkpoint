@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import profileAsset from "@/assets/profile-photo.jpg.asset.json";
+
 const TITLE = "Abdirahman Nur Ibrahim — Aspiring Frontend Developer";
 const DESCRIPTION =
   "Portfolio of Abdirahman Nur Ibrahim, an aspiring frontend developer and future software engineer.";
@@ -27,16 +29,14 @@ function Index() {
       style={{ backgroundImage: "var(--gradient-hero)" }}
     >
       <section className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 items-center justify-items-center gap-10 px-6 py-16 md:grid-cols-[auto_minmax(0,36rem)] md:justify-center md:justify-items-start md:gap-20 md:px-10">
-        {/* Profile picture — initials stand in until the real photo is provided */}
-        <div
-          role="img"
-          aria-label="Abdirahman Nur Ibrahim"
-          className="flex aspect-square w-48 shrink-0 items-center justify-center rounded-full border-4 border-primary bg-card shadow-glow sm:w-56 md:w-[280px]"
-        >
-          <span className="font-display text-6xl font-semibold tracking-tight text-highlight md:text-7xl">
-            AN
-          </span>
-        </div>
+        <img
+          src={profileAsset.url}
+          alt="Abdirahman Nur Ibrahim"
+          width={640}
+          height={640}
+          fetchPriority="high"
+          className="aspect-square w-48 shrink-0 rounded-full border-4 border-primary bg-card object-cover shadow-glow sm:w-56 md:w-[280px]"
+        />
 
         <div className="min-w-0 max-w-xl text-center md:text-left">
           <p className="text-sm font-semibold tracking-[0.3em] text-highlight">HELLO, I'M</p>
